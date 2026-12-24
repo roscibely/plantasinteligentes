@@ -69,8 +69,6 @@ A peça separadora protege o compartimento eletrônico contra o contato direto c
 
 
 
-## 5. Considerações finais
-
 Os modelos STL foram desenvolvidos para permitir a reprodução do protótipo apresentado no e-book. As peças podem ser impressas em impressoras 3D domésticas compatíveis com filamento PLA.
 
 Ajustes dimensionais e de fatiamento podem ser necessários dependendo das características da impressora utilizada.
